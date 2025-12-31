@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>VM Authentication Complete</title>
+</head>
+<body>
+    <script type="text/javascript">
+        // This sends the OAuth code/token back to the main Flutter window
+        window.opener.postMessage(window.location.href, "*");
+        window.close();
+    </script>
+</body>
+</html>
